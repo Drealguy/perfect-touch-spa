@@ -1,4 +1,4 @@
-"use client";
+why"use client";
 
 import Link from "next/link";
 import { useState, useEffect } from "react";
@@ -72,7 +72,7 @@ export default function Book() {
     }
 
     // Business WhatsApp number
-    const whatsappNumber = "2348000000000"; 
+    const whatsappNumber = "2348057058783"; 
     
     // Join the array of selected services into a readable string
     const servicesString = selectedServices.join(", ");
